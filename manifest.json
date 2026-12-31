@@ -1,8 +1,8 @@
 {
   "name": "迷雾插件",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "manifest_version": 1,
-  "description": "单张地图迷雾、墙、门、探索记忆、魔法黑暗与光源",
+  "description": "单张地图迷雾、进入才显示、视野墙、格挡墙、门、探索记忆、魔法黑暗与光源",
   "icon": "https://kexinzhanga.github.io/dashidai-fog/icon.svg",
   "background_url": "https://kexinzhanga.github.io/dashidai-fog/background.html",
   "action": {
@@ -10,6 +10,6 @@
     "icon": "https://kexinzhanga.github.io/dashidai-fog/icon.svg",
     "popover": "https://kexinzhanga.github.io/dashidai-fog/panel.html",
     "width": 344,
-    "height": 512
+    "height": 586
   }
 }
